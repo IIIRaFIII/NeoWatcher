@@ -1,0 +1,24 @@
+﻿version: '3.9'
+
+services:
+  neo-watcher-db:
+    container_name: neo-watcher-postgres
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_DB: neowatcher
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5439:5432"
+    volumes:
+      - neo-watcher-postgres-data:/var/lib/postgresql/data
+    networks:
+      - neo-watcher-network
+
+volumes:
+  neo-watcher-postgres-data:
+
+networks:
+  neo-watcher-network:
+    driver: bridge

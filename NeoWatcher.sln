@@ -6,16 +6,19 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.Domain", "src\NeoWatcher.Domain\NeoWatcher.Domain.csproj", "{AA659AAC-0D6C-40FC-B203-9E533318CED1}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionItems", "SolutionItems", "{CB0D0FE1-0475-4667-82D4-C23137D42EDD}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoWatcher.Application", "src\NeoWatcher.Application\NeoWatcher.Application.csproj", "{56A4A36E-8644-4B9E-9E52-F37C0E4584CD}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.Application", "src\NeoWatcher.Application\NeoWatcher.Application.csproj", "{56A4A36E-8644-4B9E-9E52-F37C0E4584CD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoWatcher.Contracts", "src\NeoWatcher.Contracts\NeoWatcher.Contracts.csproj", "{B5D916C5-7A22-466E-8FAA-191DB0382327}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.Contracts", "src\NeoWatcher.Contracts\NeoWatcher.Contracts.csproj", "{B5D916C5-7A22-466E-8FAA-191DB0382327}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoWatcher.Infrastructure.EFCore", "src\NeoWatcher.Infrastructure.EFCore\NeoWatcher.Infrastructure.EFCore.csproj", "{5139D58E-6AE0-411F-B3B0-328C46862B08}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.Infrastructure.EFCore", "src\NeoWatcher.Infrastructure.EFCore\NeoWatcher.Infrastructure.EFCore.csproj", "{5139D58E-6AE0-411F-B3B0-328C46862B08}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoWatcher.WebApi", "src\NeoWatcher.WebApi\NeoWatcher.WebApi.csproj", "{6BA2641D-D988-42B2-A8EC-3BCCAA8B3DDD}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.WebApi", "src\NeoWatcher.WebApi\NeoWatcher.WebApi.csproj", "{6BA2641D-D988-42B2-A8EC-3BCCAA8B3DDD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoWatcher.Presenters", "src\NeoWatcher.Presenters\NeoWatcher.Presenters.csproj", "{29D5A87B-6DE0-472D-8851-44DACDF66D1A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NeoWatcher.Presenters", "src\NeoWatcher.Presenters\NeoWatcher.Presenters.csproj", "{29D5A87B-6DE0-472D-8851-44DACDF66D1A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
