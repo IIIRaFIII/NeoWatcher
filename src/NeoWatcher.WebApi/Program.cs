@@ -1,14 +1,20 @@
 using Microsoft.EntityFrameworkCore;
-using NeoWatcher.Infrastructure;
-using NeoWatcher.Infrastructure.EFCore;
-using static NeoWatcher.Infrastructure.EFCore.ApplicationDbContext;
+using NeoWatcher.Application.DependencyInjection;
+using NeoWatcher.Application.Services;
+using NeoWatcher.Infrastructure.EFCore.DependencyInjection;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddDbContext<ApplicationDbContext>(options =>
-{
-    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"));
-});
+// ====================== DI ======================
+builder.Services.AddDataAccessLayer(builder.Configuration);
+builder.Services.AddApplication();
+
+builder.Services.AddControllers();           
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+// ====================== BackgroundService ======================
+builder.Services.AddHostedService<NeoSyncJobService>();
 
 var app = builder.Build();
 
@@ -17,5 +23,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+app.UseHttpsRedirection();
+app.MapControllers();
 
 app.Run();

@@ -11,9 +11,9 @@ namespace NeoWatcher.Domain.Entity.NearEarthObject
     {
         public double Value { get; }
         private VelocityKmH(double value) => Value = value;
-        public static Result Create(double kmPerHour)
+        public static Result<VelocityKmH> Create(double kmPerHour)
         {
-            if (kmPerHour <= 0) return Result.Failure("Velocity must be positive");
+            if (kmPerHour <= 0) return Result.Failure<VelocityKmH>("Velocity must be positive");
             return Result.Success(new VelocityKmH(kmPerHour));
         }
     }
